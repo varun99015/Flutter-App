@@ -1,0 +1,86 @@
+name: space_explorer
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  url_launcher: ^6.0.20
+  video_player: ^2.5.1
+  provider: ^6.0.5  # Add this line
+  intl: ^0.18.1     # Add this line
+  http: ^0.13.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  assets:
+    - assets/photo.jpg
+    - assets/black.png
+    - assets/image2.jpg
+    - assets/nebulae1.jpg
+    - assets/nebulae2.jpg
+    - assets/nebulae3.jpg
+    - assets/nebulae.jpg
+    - assets/background.jpeg
+    - assets/milkyway.jpg
+    - assets/background1.jpg
+    - assets/wallpaper.gif
+    - assets/sun.jpg
+    - assets/mercury.jpg
+    - assets/venus.jpg
+    - assets/mars.jpg
+    - assets/earth.jpg
+    - assets/jupiter.jpg
+    - assets/saturn.jpg
+    - assets/uranus.jpg
+    - assets/neptune.jpg
+    - assets/audio/Painting The Solar System.mp3
+    - assets/silverlistback.jpeg
+    - assets/milkyway.jpg
+    - assets/bode.jpeg
+    - assets/cigar.jpg
+    - assets/backward.jpg
+    - assets/whirlpool.jpeg
+    - assets/andromeda.jpg
+    - assets/h.jpg
+    - assets/sushant.jpg
+    - assets/varun.jpg
+    - assets/r1.jpeg
+    - assets/cosmic.jpeg
+    - assets/de.jpg
+    - assets/dm.jpg
+    - assets/de1.jpeg
+    - assets/n1.jpeg
+    - assets/n2.jpeg
+    - assets/n3.jpeg
+    - assets/e1.jpeg
+    - assets/e2.jpg
+    - assets/e3.jpeg
+    - images/c1.jpeg
+    - images/c2.jpeg
+    - images/c3.jpeg
+    - images/c4.jpeg
+    - images/c5.jpeg
+
+  uses-material-design: true
+
+  fonts:
+    - family: Times New Roman
+      fonts:
+        - asset: fonts/Times New Roman.ttf
+    - family: Alex
+      fonts:
+        - asset: fonts/AlexBrush-Regular.ttf
+    - family: DancingScript
+      fonts:
+        - asset: fonts/DancingScript-Regular.otf
